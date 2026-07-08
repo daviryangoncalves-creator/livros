@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Freida McFadden</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/4f0a1b5b71.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>📚 Freida McFadden</h1>
+
+            <p>Thrillers Psicológicos</p>
+
+        </div>
+
+        <div class="pesquisa">
+
+            <input type="text" id="pesquisa" placeholder="Pesquisar livro...">
+
+            <button id="modo">🌙</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- BANNER -->
+
+    <section class="banner">
+
+        <div class="banner-texto">
+
+            <h2>Descubra os livros que conquistaram milhões de leitores.</h2>
+
+            <p>
+                Suspense, mistério e reviravoltas surpreendentes em cada página.
+            </p>
+
+            <button id="explorar">
+                Explorar Livros
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATÁLOGO -->
+
+    <main>
+
+        <section class="cards" id="cards">
+
+            <!-- Livro 1 -->
+
+            <div class="card" data-name="A Empregada">
+
+                <img src="img/empregada.jpg" alt="A Empregada">
+
+                <h2>A Empregada</h2>
+
+                <p>
+                    Millie consegue um emprego em uma mansão,
+                    mas logo percebe que a família guarda segredos.
+                </p>
+
+                <div class="acoes">
+
+                    <button class="favorito">
+                        ❤
+                    </button>
+
+                    <button class="info">
+                        Saiba Mais
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Livro 2 -->
+
+            <div class="card" data-name="O Segredo da Empregada">
+
+                <img src="img/segredo.jpg" alt="O Segredo da Empregada">
+
+                <h2>O Segredo da Empregada</h2>
+
+                <p>
+                    Millie retorna para enfrentar novos mistérios
+                    e perigos inesperados.
+                </p>
+
+                <div class="acoes">
+
+                    <button class="favorito">
+                        ❤
+                    </button>
+
+                    <button class="info">
+                        Saiba Mais
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Livro 3 -->
+
+            <div class="card" data-name="A Empregada Está de Olho">
+
+                <img src="img/olho.jpg" alt="A Empregada Está de Olho">
+
+                <h2>A Empregada Está de Olho</h2>
+
+                <p>
+                    Um novo bairro.
+                    Novos vizinhos.
+                    Novos segredos.
+                </p>
+
+                <div class="acoes">
+
+                    <button class="favorito">
+                        ❤
+                    </button>
+
+                    <button class="info">
+                        Saiba Mais
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Livro 4 -->
+
+            <div class="card" data-name="Nunca Minta">
+
+                <img src="img/nunca.jpg" alt="Nunca Minta">
+
+                <h2>Nunca Minta</h2>
+
+                <p>
+                    Um casal fica preso em uma casa isolada
+                    durante uma tempestade.
+                </p>
+
+                <div class="acoes">
+
+                    <button class="favorito">
+                        ❤
+                    </button>
+
+                    <button class="info">
+                        Saiba Mais
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Livro 5 -->
+
+            <div class="card" data-name="A Professora">
+
+                <img src="img/professora.jpg" alt="A Professora">
+
+                <h2>A Professora</h2>
+
+                <p>
+                    Um thriller psicológico ambientado em uma escola
+                    cheia de segredos.
+                </p>
+
+                <div class="acoes">
+
+                    <button class="favorito">
+                        ❤
+                    </button>
+
+                    <button class="info">
+                        Saiba Mais
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Livro 6 -->
+
+            <div class="card" data-name="A Prisão">
+
+                <img src="img/prisao.jpg" alt="A Prisão">
+
+                <h2>A Prisão</h2>
+
+                <p>
+                    Uma mulher desperta presa em uma cela sem saber
+                    como chegou ali.
+                </p>
+
+                <div class="acoes">
+
+                    <button class="favorito">
+                        ❤
+                    </button>
+
+                    <button class="info">
+                        Saiba Mais
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span id="fechar">&times;</span>
+
+            <h2 id="tituloModal"></h2>
+
+            <p id="descricaoModal"></p>
+
+            <div class="avaliacao">
+
+                <span>⭐⭐⭐⭐⭐</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <p>
+
+            Desenvolvido para fãs dos livros de Freida McFadden ❤️
+
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
